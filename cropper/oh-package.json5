@@ -1,0 +1,13 @@
+{
+  "name": "@lortunate/cropper",
+  "version": "1.0.0",
+  "description": "A simple perspective crop component",
+  "main": "Index.ets",
+  "author": "Lortunate",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/Lortunate/PerspectiveCrop-OHOS",
+  "tags": [
+    "crop"
+  ],
+  "dependencies": {}
+}

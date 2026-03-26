@@ -1,0 +1,11 @@
+{
+  "module": {
+    "name": "cropper",
+    "type": "har",
+    "deviceTypes": [
+      "default",
+      "tablet",
+      "2in1"
+    ]
+  }
+}
